@@ -1,4 +1,5 @@
 # Teaching an AI to Smell
+Live demo: https://huggingface.co/spaces/summaira-muzaffar/openpom-odor-predictor
 
 Predicting what a molecule smells like, straight from its structure.
 
