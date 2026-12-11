@@ -1,5 +1,7 @@
 # Teaching an AI to Smell
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![RDKit](https://img.shields.io/badge/RDKit-1E6F5C)](https://www.rdkit.org/) [![Live Demo](https://img.shields.io/badge/Live%20Demo-Hugging%20Face-FFD21F?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/summaira-muzaffar/openpom-odor-predictor)
+
 Live demo: https://huggingface.co/spaces/summaira-muzaffar/openpom-odor-predictor
 
 ## What it does
@@ -11,6 +13,17 @@ Predicting what a molecule smells like, straight from its structure.
 - The model predicts which of 138 smell words apply, such as fruity, smoky, vanilla, fishy.
 - It is a reproduction and extension of the Principal Odor Map (POM) from Lee et al. (Science, 2023).
 - It uses the OpenPOM dataset: 4,983 molecules, each labelled with up to 138 odor descriptors.
+
+## How it works
+
+![Architecture](architecture.svg)
+
+- Give the model a molecule, written as a SMILES string, which is a short text code for a molecule.
+- RDKit turns that text into an atom graph, where atoms are nodes and bonds are edges.
+- The MPNN passes information between atoms for 5 rounds, then maps it to a 256 number odor map.
+- That odor map is used to predict which of 138 smell words apply, such as fruity or smoky.
+- A Morgan fingerprint MLP baseline is trained on the same split, so the graph model can be compared.
+- The improved MPNN scored 0.811 and the baseline scored 0.850, on the test set ROC-AUC.
 
 ## What I did
 
