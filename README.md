@@ -1,4 +1,12 @@
-# Teaching an AI to Smell
+<div align="center">
+
+<h1>Teaching an AI to Smell</h1>
+
+**Predicting what a molecule smells like, straight from its structure.**
+
+[Live Demo](https://huggingface.co/spaces/summaira-muzaffar/openpom-odor-predictor) · [What it does](#what-it-does) · [How it works](#how-it-works) · [What I did](#what-i-did) · [Results](#results)
+
+</div>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![RDKit](https://img.shields.io/badge/RDKit-1E6F5C)](https://www.rdkit.org/) [![Live Demo](https://img.shields.io/badge/Live%20Demo-Hugging%20Face-FFD21F?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/summaira-muzaffar/openpom-odor-predictor)
 
